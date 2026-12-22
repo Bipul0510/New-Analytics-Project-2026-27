@@ -1,0 +1,9 @@
+dept_id,dept_name,location,annual_budget
+1,Engineering,Bengaluru,52000000
+2,Sales,Mumbai,38000000
+3,Marketing,Mumbai,21000000
+4,Finance,Delhi,16000000
+5,Human Resources,Pune,9000000
+6,Operations,Hyderabad,27000000
+7,Customer Support,Chennai,18000000
+8,Legal,Delhi,7000000
