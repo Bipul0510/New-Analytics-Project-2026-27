@@ -1,0 +1,7 @@
+carrier_id,carrier_name,mode
+1,SwiftRoad,Road
+2,BlueLine Freight,Road
+3,RailLink,Rail
+4,SkyCargo,Air
+5,TransIndia Express,Road
+6,GreenMile,Road
