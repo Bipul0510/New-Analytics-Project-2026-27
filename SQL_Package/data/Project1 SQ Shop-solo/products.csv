@@ -1,0 +1,61 @@
+product_id,product_name,category,price,cost
+1,Headphones,Electronics,2732.0,1888.0
+2,Smartwatch,Electronics,1229.0,624.0
+3,Power Bank,Electronics,585.0,381.0
+4,Bluetooth Speaker,Electronics,2318.0,1677.0
+5,Webcam,Electronics,3065.0,2105.0
+6,Keyboard,Electronics,3522.0,2077.0
+7,Mouse,Electronics,2869.0,2022.0
+8,USB Hub,Electronics,2553.0,1278.0
+9,Phone Stand,Electronics,1713.0,1183.0
+10,Charger,Electronics,7718.0,5598.0
+11,Desk Lamp,Home,4938.0,3663.0
+12,Water Bottle,Home,1070.0,643.0
+13,Storage Box,Home,2767.0,1794.0
+14,Wall Clock,Home,3021.0,1771.0
+15,Cushion Set,Home,2724.0,1327.0
+16,Coffee Mug,Home,1571.0,904.0
+17,Air Freshener,Home,2139.0,1188.0
+18,Plant Pot,Home,4548.0,3338.0
+19,Bedsheet,Home,3994.0,2882.0
+20,Towel Set,Home,3690.0,2235.0
+21,T-Shirt,Fashion,4703.0,3078.0
+22,Jeans,Fashion,4828.0,2743.0
+23,Sneakers,Fashion,2523.0,1526.0
+24,Backpack,Fashion,204.0,109.0
+25,Cap,Fashion,2338.0,1549.0
+26,Hoodie,Fashion,1966.0,905.0
+27,Socks,Fashion,3677.0,2053.0
+28,Belt,Fashion,1711.0,1069.0
+29,Sunglasses,Fashion,4297.0,3011.0
+30,Wallet,Fashion,4184.0,1926.0
+31,Face Wash,Beauty,2636.0,1249.0
+32,Moisturiser,Beauty,300.0,148.0
+33,Sunscreen,Beauty,270.0,189.0
+34,Lip Balm,Beauty,1933.0,892.0
+35,Hair Oil,Beauty,2037.0,1484.0
+36,Serum,Beauty,3022.0,1612.0
+37,Shampoo,Beauty,4185.0,2347.0
+38,Perfume,Beauty,3909.0,2758.0
+39,Body Lotion,Beauty,885.0,551.0
+40,Kajal,Beauty,3073.0,1808.0
+41,Yoga Mat,Fitness,1570.0,1163.0
+42,Dumbbells,Fitness,4193.0,2342.0
+43,Resistance Bands,Fitness,2252.0,1017.0
+44,Skipping Rope,Fitness,289.0,147.0
+45,Protein Shaker,Fitness,1688.0,1022.0
+46,Gym Gloves,Fitness,4264.0,1954.0
+47,Foam Roller,Fitness,2845.0,1662.0
+48,Fitness Tracker,Fitness,4175.0,2770.0
+49,Knee Support,Fitness,2491.0,1658.0
+50,Jump Mat,Fitness,2689.0,1845.0
+51,Almonds,Grocery,1841.0,1090.0
+52,Green Tea,Grocery,1178.0,861.0
+53,Olive Oil,Grocery,2062.0,1457.0
+54,Oats,Grocery,1164.0,771.0
+55,Honey,Grocery,2750.0,1747.0
+56,Peanut Butter,Grocery,929.0,487.0
+57,Dark Chocolate,Grocery,2895.0,1922.0
+58,Granola,Grocery,2556.0,1896.0
+59,Coffee Beans,Grocery,2714.0,1782.0
+60,Trail Mix,Grocery,2022.0,997.0
