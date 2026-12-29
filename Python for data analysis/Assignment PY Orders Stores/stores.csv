@@ -1,0 +1,25 @@
+store_id,store_name,city,opened_year,area_sqft
+S01,QuickKart Bengaluru Central,Bengaluru,2019,3899
+S02,QuickKart Bengaluru North,Bengaluru,2020,2072
+S03,QuickKart Bengaluru South,Bengaluru,2020,3563
+S04,QuickKart Bengaluru East,Bengaluru,2022,4231
+S05,QuickKart Mumbai Central,Mumbai,2022,4132
+S06,QuickKart Mumbai North,Mumbai,2022,4017
+S07,QuickKart Mumbai South,Mumbai,2023,2838
+S08,QuickKart Mumbai East,Mumbai,2020,2331
+S09,QuickKart Delhi Central,Delhi,2022,2278
+S10,QuickKart Delhi North,Delhi,2023,2994
+S11,QuickKart Delhi South,Delhi,2021,3745
+S12,QuickKart Delhi East,Delhi,2020,2750
+S13,QuickKart Hyderabad Central,Hyderabad,2021,2859
+S14,QuickKart Hyderabad North,Hyderabad,2023,2377
+S15,QuickKart Hyderabad South,Hyderabad,2024,2191
+S16,QuickKart Hyderabad East,Hyderabad,2021,2023
+S17,QuickKart Pune Central,Pune,2024,2064
+S18,QuickKart Pune North,Pune,2021,3677
+S19,QuickKart Pune South,Pune,2022,2562
+S20,QuickKart Pune East,Pune,2020,4120
+S21,QuickKart Chennai Central,Chennai,2020,2974
+S22,QuickKart Chennai North,Chennai,2019,3158
+S23,QuickKart Chennai South,Chennai,2021,2452
+S24,QuickKart Chennai East,Chennai,2019,2295
