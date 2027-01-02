@@ -3,5 +3,4 @@ Package included:
 - PowerBI
 - Python Basics
 - Python for data analysis
-- SQL Package
 
